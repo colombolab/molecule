@@ -1,0 +1,10 @@
+torch==2.6.0+cu126
+captum==0.8.0
+rdkit==2024.09.4
+adabelief-pytorch==0.2.1
+umap-learn==0.5.7
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.4.1
+matplotlib==3.8.4
+seaborn==0.13.2
