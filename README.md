@@ -1,4 +1,4 @@
-# 🧠 MOLECULE: Molecular-dynamics and Optimized deep Learning for Entropy-regularized Classification and Uncertainty-aware Ligand Evaluation. 
+# 🧬 MOLECULE: Molecular-dynamics and Optimized deep Learning for Entropy-regularized Classification and Uncertainty-aware Ligand Evaluation.
 
 This project explores a deep learning approach for classifying protein-ligand interactions as **allosteric** or **orthosteric** based on time-resolved molecular dynamics (MD) data and ligand fingerprints.
 
@@ -21,6 +21,10 @@ project-root/
 │   │   │   │   ├── 0O7_4ebv.mol
 │   │   │   │   ├── 0O8_4e6c.mol
 │   │   │   │   ├── ...
+│   │   │   ├── Allosteric_ligand_summary.csv
+│   │   ├── residues_extraction/
+│   │   │   ├── Allosteric_pdbs_residues.tsv
+│   │   │   ├── Allosteric_pdbs_residues_with_data.csv
 │   ├── Orthosteric/
 │   │   ├── MD_data/
 │   │   │   ├── 1a9u_MD_data.csv
@@ -31,6 +35,24 @@ project-root/
 │   │   │   │   ├── 0CI_7n5y.mol
 │   │   │   │   ├── 0LI_4u0i.mol
 │   │   │   │   ├── ...
+│   │   │   ├── Orthosteric_ligand_summary.csv
+│   │   ├── residues_extraction/
+│   │   │   ├── Orthosteric_pdbs_residues.tsv
+│   │   │   ├── Orthosteric_pdbs_residues_with_data.csv
+│   ├── MD_data_extraction.py	
+│   ├── residues_extraction_set.py	
+│   ├── README.txt
+├── MD_simulations/
+│   ├── Allosteric/
+│   │   ├── ABL1_3pyy
+│   │   ├── ABL1_3qrk
+│   │   ├── ...
+│   ├── Orthosteric/
+│   │   ├── ABL1_2gqg
+│   │   ├── ABL1_2hyy
+│   │   ├── ...
+│   ├── prod.in
+│   ├── README.txt
 ├── molecule.ipynb              # Jupyter notebook for running the main pipeline
 ├── repository.py               # Core training, inference, and utility functions
 ├── requirements.txt            # List of dependencies
